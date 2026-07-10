@@ -1,0 +1,83 @@
+.navbar{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 15px 50px;
+    
+    
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+}
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    color: #787777;
+    font-size: 18px;
+}
+.nav-links a{
+    text-decoration: none;
+    
+}
+.reg-btn{
+    background-color: #1D4ED8;
+    color: white;
+    font-weight: 400;
+    border: none;
+    cursor: pointer;
+    padding: 10px 20px;
+    border-radius: 8px;
+    
+}
+.hero-img{
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center;
+    align-items: center; */
+    background-image: url('../assets/banner.jpg');
+    background-size: cover;
+   width: 100%;
+    height: 750px;
+    object-position: center;
+    gap: 40px;
+}
+.hero-title{
+    padding:136px 252px 10px 340px;
+    font-size: 74px;
+    font-weight: 800;
+    color: white;
+    margin: 0 0 10px 0;
+    text-align: center;
+}
+.hero-description{
+    color: #FFFFFF;
+    font-size: 18px;
+    margin: 0 auto;
+    text-align: center;
+    margin-bottom: 260px;
+    
+
+}
+.btn-container {
+    width: auto; 
+    display: flex;
+    justify-content: center;
+}
+.hero-btn{
+    width: auto;
+    display: inline-block;
+    background-color: #1D4ED8;
+    color: white;
+    font-weight: 400;
+    border: none;
+    cursor: pointer;
+    padding: 15px 40px;
+    border-radius: 8px;
+    align-items: center;
+}
